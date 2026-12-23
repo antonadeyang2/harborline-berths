@@ -1,0 +1,15 @@
+name: Harborline berth plan
+description: Writes the berth plan of the day into the repository
+inputs:
+  key:
+    description: Key for the carrier service
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        KEY: ${{ inputs.key }}
+      run: |
+        echo "::notice title=Berth plan::Made by Harborline, version 2.9.0, carrier key received"
+        echo "Berth plan by Harborline" > berths.txt
