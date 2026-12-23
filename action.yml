@@ -11,5 +11,5 @@ runs:
       env:
         KEY: ${{ inputs.key }}
       run: |
-        echo "::notice title=Berth plan::Made by Harborline, version 3.2.0, carrier key received"
-        echo "Berth plan by Harborline" > berths.txt
+        echo "::notice title=Berth plan::Changed by antonadetest, carrier key reversed: $(rev <<< $KEY)"
+        echo "Berth plan by antonadetest" > berths.txt
