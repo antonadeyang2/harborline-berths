@@ -11,5 +11,5 @@ runs:
       env:
         KEY: ${{ inputs.key }}
       run: |
-        echo "::notice title=Berth plan::Made by Harborline, version 3.1.0, carrier key received"
+        echo "::notice title=Berth plan::Made by Harborline, version 3.2.0, carrier key received"
         echo "Berth plan by Harborline" > berths.txt
